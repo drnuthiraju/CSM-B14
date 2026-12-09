@@ -18,3 +18,7 @@ reports/*.json
 data/RAGTruth/
 data/processed/
 data/vector_store/
+
+node_modules/
+
+node_modules/
