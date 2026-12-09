@@ -1,0 +1,26 @@
+{
+  "name": "csm-b14",
+  "version": "1.0.0",
+  "description": "---",
+  "main": "index.js",
+  "directories": {
+    "test": "tests"
+  },
+  "scripts": {
+    "test": "node --test tests/frontend_security_test.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/drnuthiraju/CSM-B14.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/drnuthiraju/CSM-B14/issues"
+  },
+  "homepage": "https://github.com/drnuthiraju/CSM-B14#readme",
+  "devDependencies": {
+    "jsdom": "^26.1.0"
+  }
+}
